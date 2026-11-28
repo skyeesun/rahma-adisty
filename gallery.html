@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=202609">
 </head>
 <body>
 
@@ -18,42 +18,48 @@
       <span class="brand-mark">RA</span>
       Rahma Adisty M. A.
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <ul class="nav-links">
+      <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="experience.html" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="index.html#certificates" data-i18n="nav.certificates">Certificates</a></li>
+      <li><a href="gallery.html" class="active" data-i18n="nav.gallery">Gallery</a></li>
+      <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links">
-      <li><a href="index.html#home">Home</a></li>
-      <li><a href="index.html#skills">Skills</a></li>
-      <li><a href="experience.html">Experience</a></li>
-      <li><a href="projects.html">Project</a></li>
-      <li><a href="index.html#certificates">Certificates</a></li>
-      <li><a href="gallery.html" class="active">Gallery</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-    </ul>
+    </div>
   </div>
 </header>
 
 <section class="page-header">
   <div class="container">
-    <a href="index.html" class="breadcrumb">← Back to home</a>
-    <h1>Visual Design Showcase</h1>
-    <p>Selected works in graphic design, social media content, posters, logos, and illustration.</p>
+    <a href="index.html" class="breadcrumb" data-i18n="btn.backHome">← Back to home</a>
+    <h1 data-id="Galeri Desain Visual">Visual Design Showcase</h1>
+    <p data-id="Karya pilihan di bidang desain grafis, konten media sosial, poster, logo, dan ilustrasi.">Selected works in graphic design, social media content, posters, logos, and illustration.</p>
   </div>
 </section>
 
 <section class="gallery-section">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Social Media</span>
-      <h2>Feeds &amp; content design</h2>
-      <p>Social media content created for @piapitengaran and @baahiratul.ilm.</p>
+      <span class="section-kicker" data-id="Media Sosial">Social Media</span>
+      <h2 data-id="Desain feed &amp; konten">Feeds &amp; content design</h2>
+      <p data-id="Konten media sosial yang dibuat untuk @piapitengaran dan @baahiratul.ilm.">Social media content created for @piapitengaran and @baahiratul.ilm.</p>
     </div>
 
     <!-- Akun 1 -->
     <div class="feed-account">
       <div class="feed-account-head">
         <a class="feed-handle" href="https://instagram.com/piapitengaran" target="_blank" rel="noopener">@piapitengaran ↗</a>
-        <p>Instagram feed &amp; content design for Al-Irsyad Islamic Boarding School.</p>
+        <p data-id="Desain feed &amp; konten Instagram untuk Pesantren Islam Al Irsyad.">Instagram feed &amp; content design for Al-Irsyad Islamic Boarding School.</p>
       </div>
       <div class="feed-carousel" data-feed-carousel>
         <button class="feed-nav prev" aria-label="Previous feeds">‹</button>
@@ -85,7 +91,7 @@
     <div class="feed-account">
       <div class="feed-account-head">
         <a class="feed-handle" href="https://instagram.com/baahiratul.ilm" target="_blank" rel="noopener">@baahiratul.ilm ↗</a>
-        <p>Instagram feed &amp; content design as Head of Multimedia.</p>
+        <p data-id="Desain feed &amp; konten Instagram selama menjabat sebagai Head of Multimedia.">Instagram feed &amp; content design as Head of Multimedia.</p>
       </div>
       <div class="feed-carousel" data-feed-carousel>
         <button class="feed-nav prev" aria-label="Previous feeds">‹</button>
@@ -118,17 +124,17 @@
 <section class="gallery-section section-alt">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Event Materials</span>
-      <h2>Posters &amp; proposal templates</h2>
-      <p>Event posters and proposal templates made for campus and community events.</p>
+      <span class="section-kicker" data-id="Materi Acara">Event Materials</span>
+      <h2 data-id="Poster &amp; template proposal">Posters &amp; proposal templates</h2>
+      <p data-id="Poster acara dan template proposal untuk kegiatan kampus maupun komunitas.">Event posters and proposal templates made for campus and community events.</p>
     </div>
 
     <div class="feed-account">
       <div class="feed-account-head">
-        <h3 class="feed-handle">Event Posters</h3>
-        <p>Posters designed for community events.</p>
+        <h3 class="feed-handle" data-id="Poster Acara">Event Posters</h3>
+        <p data-id="Poster yang dirancang untuk berbagai kegiatan komunitas.">Posters designed for community events.</p>
       </div>
-      <div class="feed-carousel is-natural" data-feed-carousel>
+      <div class="feed-carousel" data-feed-carousel>
         <button class="feed-nav prev" aria-label="Previous posters">‹</button>
         <div class="feed-track">
         <figure class="feed-item">
@@ -150,10 +156,10 @@
 
     <div class="feed-account">
       <div class="feed-account-head">
-        <h3 class="feed-handle">Proposal Templates</h3>
-        <p>Proposal templates made for student organization events.</p>
+        <h3 class="feed-handle" data-id="Template Proposal">Proposal Templates</h3>
+        <p data-id="Template proposal untuk kegiatan organisasi mahasiswa.">Proposal templates made for student organization events.</p>
       </div>
-      <div class="feed-carousel is-natural" data-feed-carousel>
+      <div class="feed-carousel is-top-crop" data-feed-carousel>
         <button class="feed-nav prev" aria-label="Previous proposal templates">‹</button>
         <div class="feed-track">
         <figure class="feed-item">
@@ -174,17 +180,17 @@
 <section class="gallery-section">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Logo &amp; Illustration</span>
-      <h2>Logos &amp; illustration work</h2>
-      <p>Logo marks and illustration pieces made for events, organizations, and business.</p>
+      <span class="section-kicker" data-id="Logo &amp; Ilustrasi">Logo &amp; Illustration</span>
+      <h2 data-id="Karya logo &amp; ilustrasi">Logos &amp; illustration work</h2>
+      <p data-id="Desain logo dan ilustrasi untuk acara, organisasi, dan usaha.">Logo marks and illustration pieces made for events, organizations, and business.</p>
     </div>
 
     <div class="feed-account">
       <div class="feed-account-head">
-        <h3 class="feed-handle">Logos</h3>
-        <p>Logo marks made for events, organizations, and business.</p>
+        <h3 class="feed-handle" data-id="Logo">Logos</h3>
+        <p data-id="Desain logo untuk acara, organisasi, dan bisnis.">Logo marks made for events, organizations, and business.</p>
       </div>
-      <div class="feed-carousel is-natural" data-feed-carousel>
+      <div class="feed-carousel" data-feed-carousel>
         <button class="feed-nav prev" aria-label="Previous logos">‹</button>
         <div class="feed-track">
         <figure class="feed-item">
@@ -214,10 +220,10 @@
 
     <div class="feed-account">
       <div class="feed-account-head">
-        <h3 class="feed-handle">Illustrations</h3>
-        <p>Digital illustration pieces.</p>
+        <h3 class="feed-handle" data-id="Ilustrasi">Illustrations</h3>
+        <p data-id="Karya ilustrasi digital.">Digital illustration pieces.</p>
       </div>
-      <div class="feed-carousel is-natural" data-feed-carousel>
+      <div class="feed-carousel" data-feed-carousel>
         <button class="feed-nav prev" aria-label="Previous illustrations">‹</button>
         <div class="feed-track">
         <figure class="feed-item">
@@ -247,10 +253,33 @@
   </div>
 </section>
 
+<section class="subpage-cta">
+  <div class="container subpage-cta-inner">
+    <div>
+      <h2 data-i18n="cta.title">Interested in working together?</h2>
+      <p data-i18n="cta.desc">Open to entry-level, internship, or project roles in Business/System Analysis, UI/UX, and Manual Testing.</p>
+    </div>
+    <div class="subpage-cta-links">
+      <a class="subpage-cta-pill" href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a class="subpage-cta-pill" href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="subpage-cta-pill" href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a class="subpage-cta-pill" href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
 <footer class="site-footer">
-  © 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.
+  <div class="footer-inner">
+    <span data-i18n="footer.copy">© 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.</span>
+    <div class="footer-links">
+      <a href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=202609"></script>
 </body>
 </html>

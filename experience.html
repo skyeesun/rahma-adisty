@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=202609">
 </head>
 <body>
 
@@ -18,26 +18,32 @@
       <span class="brand-mark">RA</span>
       Rahma Adisty M. A.
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <ul class="nav-links">
+      <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="experience.html" class="active" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="index.html#certificates" data-i18n="nav.certificates">Certificates</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+      <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links">
-      <li><a href="index.html#home">Home</a></li>
-      <li><a href="index.html#skills">Skills</a></li>
-      <li><a href="experience.html" class="active">Experience</a></li>
-      <li><a href="projects.html">Project</a></li>
-      <li><a href="index.html#certificates">Certificates</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-    </ul>
+    </div>
   </div>
 </header>
 
 <section class="page-header">
   <div class="container">
-    <a href="index.html" class="breadcrumb">← Back to home</a>
-    <h1>Experience &amp; Volunteering</h1>
-    <p>Work experience alongside organizational and volunteering activities.</p>
+    <a href="index.html" class="breadcrumb" data-i18n="btn.backHome">← Back to home</a>
+    <h1 data-id="Pengalaman &amp; Organisasi">Experience &amp; Volunteering</h1>
+    <p data-id="Pengalaman kerja sekaligus kegiatan organisasi dan kepanitiaan.">Work experience alongside organizational and volunteering activities.</p>
   </div>
 </section>
 
@@ -45,17 +51,17 @@
 <section>
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Work Experience</span>
-      <h2>Where I've applied, what I've learned</h2>
+      <span class="section-kicker" data-id="Pengalaman Kerja">Work Experience</span>
+      <h2 data-id="Tempat belajar dan menerapkan keahlian">Where I've applied, what I've learned</h2>
     </div>
     <div class="timeline">
 
       <div class="timeline-item">
         <div class="timeline-head">
           <h3>UI/UX Design Intern</h3>
-          <span class="timeline-meta">CV. Berdikari Silika Tuban · Tuban, East Java · January 2025</span>
+          <span class="timeline-meta" data-id="CV. Berdikari Silika Tuban · Tuban, Jawa Timur · Januari 2025">CV. Berdikari Silika Tuban · Tuban, East Java · January 2025</span>
         </div>
-        <p>Collaborated with two team members to design the UI/UX of a company profile website based on the company's profile and requirements. Created initial wireframes through sketches to define page structure and layout, and developed interactive prototypes to demonstrate website interactions, animations, and visual effects.</p>
+        <p data-id="Berkolaborasi dengan dua anggota tim untuk mendesain UI/UX website profil perusahaan sesuai kebutuhan dan profil bisnisnya. Membuat wireframe awal melalui sketsa untuk menentukan struktur dan tata letak halaman, lalu mengembangkan interactive prototype untuk menampilkan alur interaksi, animasi, dan efek visual.">Collaborated with two team members to design the UI/UX of a company profile website based on the company's profile and requirements. Created initial wireframes through sketches to define page structure and layout, and developed interactive prototypes to demonstrate website interactions, animations, and visual effects.</p>
         <div class="tag-row">
           <span class="tag">UI/UX Design</span>
           <span class="tag">Wireframing</span>
@@ -66,30 +72,30 @@
 
       <div class="timeline-item">
         <div class="timeline-head">
-          <h3>Computer Lab &amp; Public Relations Assistant</h3>
-          <span class="timeline-meta">Al Irsyad Islamic Boarding School · Tengaran, Central Java · 2021 — 2022</span>
-        </div>
-        <p>Assisted with the management and operation of the computer laboratory to support student activities. Also supported public relations activities, including managing social media content and responding to inquiries from parents and prospective students.</p>
-        <div class="tag-row">
-          <span class="tag">Computer Literacy</span>
-          <span class="tag">Communication</span>
-          <span class="tag">Social Media Management</span>
-          <span class="tag">Content Management</span>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-head">
           <h3>Head of Multimedia</h3>
-          <span class="timeline-meta">@Baahiratul Ilm · 2020 — Present | <a href="https://www.instagram.com/baahiratul.ilm"class="project-link">Visit Us!</a>
+          <span class="timeline-meta">@Baahiratul Ilm · <span data-id="2020 — Sekarang">2020 — Present</span> | <a href="https://www.instagram.com/baahiratul.ilm" target="_blank" rel="noopener" class="project-link" data-id="Kunjungi akun">Visit Us!</a>
           </span>
         </div>
-        <p>Led the multimedia division in creating visual content and digital media for social media and online events. Collaborated with team members to plan and produce promotional materials, social media content, certificates, and other visual assets.</p>
+        <p data-id="Memimpin divisi multimedia dalam memproduksi konten visual dan media digital untuk media sosial serta acara daring. Bekerja sama dengan tim untuk merencanakan dan menyiapkan materi promosi, konten feed, sertifikat, dan kebutuhan aset visual lainnya.">Led the multimedia division in creating visual content and digital media for social media and online events. Collaborated with team members to plan and produce promotional materials, social media content, certificates, and other visual assets.</p>
         <div class="tag-row">
           <span class="tag">Graphic Design</span>
           <span class="tag">Social Media Management</span>
           <span class="tag">Content Creation</span>
           <span class="tag">Leadership</span>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <h3>Computer Lab &amp; Public Relations Assistant</h3>
+          <span class="timeline-meta" data-id="Pesantren Islam Al Irsyad · Tengaran, Jawa Tengah · 2021 — 2022">Al Irsyad Islamic Boarding School · Tengaran, Central Java · 2021 — 2022</span>
+        </div>
+        <p data-id="Membantu pengelolaan dan operasional laboratorium komputer untuk mendukung kegiatan belajar siswa. Turut membantu tugas kehumasan, termasuk mengelola konten media sosial serta melayani pertanyaan dari orang tua dan calon siswa.">Assisted with the management and operation of the computer laboratory to support student activities. Also supported public relations activities, including managing social media content and responding to inquiries from parents and prospective students.</p>
+        <div class="tag-row">
+          <span class="tag">Computer Literacy</span>
+          <span class="tag">Communication</span>
+          <span class="tag">Social Media Management</span>
+          <span class="tag">Content Management</span>
         </div>
       </div>
 
@@ -101,8 +107,8 @@
 <section class="section-alt">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Activities &amp; Volunteering</span>
-      <h2>Organizational activities</h2>
+      <span class="section-kicker" data-id="Aktivitas &amp; Kepanitiaan">Activities &amp; Volunteering</span>
+      <h2 data-id="Pengalaman organisasi">Organizational activities</h2>
     </div>
     <div class="timeline">
 
@@ -111,13 +117,13 @@
           <h3>Multimedia Coordinator</h3>
           <span class="timeline-meta">Webinar Muslimah — Be Wonderful Diamond · @baahiratul.ilm · 2023 &amp; 2024</span>
         </div>
-        <p>Coordinated the multimedia team, covering social media content, poster design, and certificate design for the event.</p>
+        <p data-id="Mengoordinasikan tim multimedia untuk kebutuhan konten media sosial, desain poster, dan desain sertifikat acara.">Coordinated the multimedia team, covering social media content, poster design, and certificate design for the event.</p>
         <div class="tag-row">
           <span class="tag">Team Coordination</span>
           <span class="tag">Social Media</span>
-          <span class="tag">Poster & Certificate Design</span>
+          <span class="tag">Poster &amp; Certificate Design</span>
         </div>
-        <a class="cert-proof" href="images/sertifikat_bwd.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="cert-proof" href="images/sertifikat_bwd.pdf" target="_blank" rel="noopener" data-id="Lihat sertifikat ↗">View certificate ↗</a>
       </div>
 
       <div class="timeline-item">
@@ -125,12 +131,12 @@
           <h3>PDD Member</h3>
           <span class="timeline-meta">Pencegahan Stunting 2023 · BEM FASILKOM UPNVJT</span>
         </div>
-        <p>Handled documentation and design, including banner and event visuals, for a campus stunting-prevention campaign.</p>
+        <p data-id="Menangani dokumentasi dan desain visual, termasuk banner dan materi grafis untuk kampanye pencegahan stunting di kampus.">Handled documentation and design, including banner and event visuals, for a campus stunting-prevention campaign.</p>
         <div class="tag-row">
           <span class="tag">Poster</span>
           <span class="tag">Event Visuals</span>
         </div>
-        <a class="cert-proof" href="images/sertifikat_cekkebal.png" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="cert-proof" href="images/sertifikat_cekkebal.png" target="_blank" rel="noopener" data-id="Lihat sertifikat ↗">View certificate ↗</a>
       </div>
 
       <div class="timeline-item">
@@ -138,12 +144,12 @@
           <h3>PDD Member</h3>
           <span class="timeline-meta">Tryout Online SNBT 2024 "Raise Your Spirit" · HIMATIFA UPNVJT</span>
         </div>
-        <p>Produced social media content, mascot, and a promotional poster for the event.</p>
+        <p data-id="Memproduksi konten media sosial, maskot, dan poster promosi untuk kegiatan tryout.">Produced social media content, mascot, and a promotional poster for the event.</p>
         <div class="tag-row">
           <span class="tag">Social Media</span>
           <span class="tag">Promotional Poster</span>
         </div>
-        <a class="cert-proof" href="images/sertifikat_tryout.jpg" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="cert-proof" href="images/sertifikat_tryout.jpg" target="_blank" rel="noopener" data-id="Lihat sertifikat ↗">View certificate ↗</a>
       </div>
 
       <div class="timeline-item">
@@ -151,12 +157,12 @@
           <h3>Multimedia Member</h3>
           <span class="timeline-meta">Beyond The Class · Forum Alumni PIAPI</span>
         </div>
-        <p>Produced visual materials, poster event, and graphic design assets for the event.</p>
+        <p data-id="Menyiapkan materi visual, poster acara, dan berbagai aset desain grafis untuk kebutuhan kegiatan.">Produced visual materials, poster event, and graphic design assets for the event.</p>
         <div class="tag-row">
           <span class="tag">Visual Materials</span>
           <span class="tag">Poster Design</span>
         </div>
-        <a class="cert-proof" href="images/sertifikat_btc.jpg" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="cert-proof" href="images/sertifikat_btc.jpg" target="_blank" rel="noopener" data-id="Lihat sertifikat ↗">View certificate ↗</a>
       </div>
 
       <div class="timeline-item">
@@ -164,22 +170,45 @@
           <h3>PDD Member</h3>
           <span class="timeline-meta">Fasilkom Goes to School 2024 · BEM FASILKOM UPNVJT</span>
         </div>
-        <p>Produced visual materials, a proposal template, and graphic design assets for the event.</p>
+        <p data-id="Memproduksi materi visual, template proposal, dan aset desain grafis untuk kegiatan sekolah.">Produced visual materials, a proposal template, and graphic design assets for the event.</p>
         <div class="tag-row">
           <span class="tag">Visual Materials</span>
           <span class="tag">Proposal Template</span>
         </div>
-        <a class="cert-proof" href="images/sertifikat_fgs.jpg" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="cert-proof" href="images/sertifikat_fgs.jpg" target="_blank" rel="noopener" data-id="Lihat sertifikat ↗">View certificate ↗</a>
       </div>
 
     </div>
   </div>
 </section>
 
+<section class="subpage-cta">
+  <div class="container subpage-cta-inner">
+    <div>
+      <h2 data-i18n="cta.title">Interested in working together?</h2>
+      <p data-i18n="cta.desc">Open to entry-level, internship, or project roles in Business/System Analysis, UI/UX, and Manual Testing.</p>
+    </div>
+    <div class="subpage-cta-links">
+      <a class="subpage-cta-pill" href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a class="subpage-cta-pill" href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="subpage-cta-pill" href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a class="subpage-cta-pill" href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
 <footer class="site-footer">
-  © 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.
+  <div class="footer-inner">
+    <span data-i18n="footer.copy">© 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.</span>
+    <div class="footer-links">
+      <a href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=202609"></script>
 </body>
 </html>

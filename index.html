@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Rahma Adisty Muffid Azzahra — Portfolio</title>
-<meta name="description" content="Rahma Adisty Muffid Azzahra — Informatics Graduate, Front-End & Web Development, UI/UX Design." />
+<meta name="description" content="Rahma Adisty Muffid Azzahra — Informatics Graduate focused on Business/System Analysis, UI/UX Direction, and Manual Testing." />
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=202609">
 </head>
 <body>
 
@@ -19,18 +19,24 @@
       <span class="brand-mark">RA</span>
       Rahma Adisty M. A.
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
     <ul class="nav-links">
-      <li><a href="#home" class="active">Home</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#project">Project</a></li>
-      <li><a href="#certificates">Certificates</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#home" class="active" data-spy-section="home" data-i18n="nav.home">Home</a></li>
+      <li><a href="#skills" data-spy-section="skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="experience.html" data-spy-section="experience" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="projects.html" data-spy-section="project" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="#certificates" data-spy-section="certificates" data-i18n="nav.certificates">Certificates</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+      <li><a href="#contact" data-spy-section="contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -38,19 +44,22 @@
 <section class="hero" id="home">
   <div class="container hero-grid">
     <div>
-      <p class="hero-eyebrow">Hello there, I'm</p>
-      <h1>Rahma Adisty<br>Muffid Azzahra</h1>
-      <p class="hero-role">Informatics Graduate · Interested in Front-End & Web Development, UI/UX Design, and Quality Assurance</p>
-      <p class="hero-desc">I enjoy combining technology and visual design to build digital products that are functional, intuitive, and visually engaging, from wireframe to working interface.</p>
+      <p class="hero-eyebrow" data-id="Halo, saya">Hello there, I'm</p>
+      <h1>Rahma Adisty <br>Muffid Azzahra</h1>
+      <p class="hero-role" data-id="Lulusan Informatika · Business/System Analysis, UI/UX Direction &amp; Manual Testing">Informatics Graduate · Business/System Analysis, UI/UX Direction &amp; Manual Testing</p>
+      <p class="hero-desc" data-id="Mengubah kebutuhan pengguna jadi spesifikasi sistem yang jelas, arahan visual yang rapi, dan fitur yang teruji.">Turning user needs into clear system specs, clean visual direction, and functionally tested products.</p>
+      <div class="hero-status">
+        <span class="hero-status-dot" aria-hidden="true"></span>
+        <span data-id="Siap Bekerja">Open to Work</span>
+      </div>
       <div class="hero-actions">
-        <a href="#project" class="btn btn-light">View my work</a>
-        <a href="images/CV_new.pdf" target="_blank" rel="noopener" class="btn btn-ghost" style="border-color:rgba(255,255,255,0.5); color:#fff8f4;">View my CV</a>
-        <a href="#contact" class="btn btn-ghost" style="border-color:rgba(255,255,255,0.5); color:#fff8f4;">Get in touch</a>
+        <a href="#project" class="btn btn-light" data-id="Lihat karya saya">View my work</a>
+        <a href="images/CV_new.pdf" target="_blank" rel="noopener" class="btn btn-ghost hero-btn-ghost" data-id="Lihat CV">View my CV</a>
       </div>
     </div>
     <div class="hero-photo-wrap">
       <div class="hero-photo">
-        <img src="images/profile.png" alt="Photo of Rahma Adisty Muffid Azzahra">
+        <img src="images/profile.png" alt="Portrait of Rahma Adisty Muffid Azzahra">
       </div>
       <div class="hero-badge"><strong>2022–2026</strong>Informatics · UPN "Veteran" Jawa Timur</div>
     </div>
@@ -61,23 +70,23 @@
 <section id="about">
   <div class="container about-grid">
     <div>
-      <span class="section-kicker">A little about me</span>
-      <h2>Turning ideas into functional, good-looking interfaces</h2>
-      <p>I'm an Informatics graduate with an interest in Front-End &amp; Web Development and UI/UX Design. Throughout my studies I worked on academic and team projects spanning web development, UI/UX design, databases, data analysis, and interactive applications. Plus hands-on experience through a UI/UX design internship and several multimedia projects.</p>
-      <p>I'm currently looking for opportunities to grow through real-world projects and keep developing my technical and creative skills.</p>
+      <span class="section-kicker" data-id="Tentang saya">About me</span>
+      <h2 data-id="Menjembatani kebutuhan pengguna hingga produk siap pakai">Bridging user needs and working products</h2>
+      <p data-id="Lulusan Informatika UPN &quot;Veteran&quot; Jawa Timur yang terbiasa menerjemahkan kebutuhan pengguna menjadi alur produk yang jelas—mulai dari gathering requirements, arahan UI/UX, prototyping (termasuk dengan bantuan AI), hingga manual testing agar produk berjalan lancar.">Informatics graduate from UPN "Veteran" Jawa Timur focused on gathering requirements, defining UX flows and visual direction, prototyping (including AI-assisted builds), and verifying functionality through manual testing.</p>
     </div>
     <div class="info-card">
-      <h3>Education</h3>
+      <h3 data-id="Pendidikan">Education</h3>
       <ul class="info-list">
-        <li><span>Program</span><span>Bachelor of Informatics</span></li>
-        <li><span>University</span><span>UPN "Veteran" Jawa Timur</span></li>
-        <li><span>Years</span><span>2022 — 2026</span></li>
+        <li><span data-id="Program Studi">Program</span><span data-id="S1 Informatika">Bachelor of Informatics</span></li>
+        <li><span data-id="Universitas">University</span><span>UPN "Veteran" Jawa Timur</span></li>
+        <li><span data-id="Tahun">Years</span><span>2022 — 2026</span></li>
       </ul>
-      <h3 style="margin-top:24px;">Interests</h3>
+      <h3 style="margin-top:24px;" data-id="Fokus Minat">Interests</h3>
       <div class="tag-row">
-        <span class="tag">Front-End Development</span>
+        <span class="tag">Business &amp; System Analysis</span>
+        <span class="tag">UI/UX Direction</span>
+        <span class="tag">Manual Testing</span>
         <span class="tag">Web Development</span>
-        <span class="tag">UI/UX Design</span>
       </div>
     </div>
   </div>
@@ -87,31 +96,39 @@
 <section id="skills" class="section-alt">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">What I work with</span>
-      <h2>Skills</h2>
+      <span class="section-kicker" data-id="Yang saya gunakan">What I work with</span>
+      <h2 data-id="Keahlian">Skills</h2>
     </div>
     <div class="skills-grid">
       <div class="skill-card">
         <h3>Web Development</h3>
-        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>SQL</li><li>MySQL</li><li>Git/GitHub</li></ul>
+        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>SQL</li><li>MySQL</li><li>Git / GitHub</li></ul>
       </div>
       <div class="skill-card">
-        <h3>UI/UX & Design</h3>
+        <h3>UI/UX &amp; Design</h3>
         <ul><li>UI/UX Design</li><li>Wireframing</li><li>Prototyping</li><li>Figma</li><li>Graphic Design</li></ul>
       </div>
       <div class="skill-card">
         <h3>Software Testing</h3>
         <ul>
-          <li>Manual Functional Testing</li><li>API Testing (Postman)</li><li>Black Box Testing</li><li>Test Case Design</li><li>ECP (Equivalence Class Partitioning) &amp; BVA (Boundary Value Analysis)</li><li>Decision Table</li><li>Defect Reporting</li>
+          <li>Manual Functional Testing</li><li>API Testing (Postman)</li><li>Black Box Testing</li><li>Test Case Design</li><li>ECP &amp; BVA</li><li>Decision Table</li><li>Defect Reporting</li>
         </ul>
       </div>
       <div class="skill-card">
-        <h3>Data & Tools</h3>
+        <h3>Data &amp; Tools</h3>
         <ul><li>Data Analysis</li><li>Data Visualization</li><li>Visual Studio Code</li><li>Google Sheets</li><li>Google Colab</li></ul>
       </div>
-      <div class="skill-card">
-        <h3>Also familiar with</h3>
-        <ul><li>Luau</li><li>Roblox Studio</li><li>StarUML</li><li>PowerDesigner</li><li>Adobe Photoshop &amp; Illustrator</li><li>Canva</li><li>Capcut</li></ul>
+    </div>
+    <div class="skills-familiar">
+      <h3 data-id="Keahlian lainnya">Also familiar with</h3>
+      <div class="tag-row">
+        <span class="tag">Luau</span>
+        <span class="tag">Roblox Studio</span>
+        <span class="tag">StarUML</span>
+        <span class="tag">PowerDesigner</span>
+        <span class="tag">Adobe Photoshop &amp; Illustrator</span>
+        <span class="tag">Canva</span>
+        <span class="tag">CapCut</span>
       </div>
     </div>
   </div>
@@ -121,56 +138,108 @@
 <section id="experience">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Where I've grown</span>
-      <h2>Experience &amp; Volunteering</h2>
-      <p>A quick look at my work experience and organizational activities — full details on the experience page.</p>
+      <span class="section-kicker" data-id="Perjalanan saya">Where I've grown</span>
+      <h2 data-id="Pengalaman &amp; Organisasi">Experience &amp; Volunteering</h2>
+      <p data-id="Ringkasan pengalaman kerja dan organisasi — selengkapnya tersedia di halaman Pengalaman.">Summary of my work and organizational roles — full details on the experience page.</p>
     </div>
     <div class="exp-preview-list">
       <div class="exp-preview-item">
         <span class="role">UI/UX Design Intern</span>
-        <span class="org">CV. Berdikari Silika Tuban</span>
-        <span class="year">2025</span>
+        <div class="exp-meta">
+          <span class="org">CV. Berdikari Silika Tuban · Tuban, East Java</span>
+          <span class="year" data-id="· Januari 2025">· January 2025</span>
+        </div>
+        <p class="exp-summary" data-id="Membuat wireframe, desain interaksi galeri, serta interactive prototype di Figma untuk website profil perusahaan 4 halaman.">Designed wireframes, gallery interactions, and clickable Figma prototypes for a 4-page company profile site.</p>
       </div>
       <div class="exp-preview-item">
         <span class="role">Head of Multimedia</span>
-        <span class="org">@Baahiratul Ilm</span>
-        <span class="year">2020 — Present</span>
+        <div class="exp-meta">
+          <span class="org">@Baahiratul Ilm · Remote / Online</span>
+          <span class="year" data-id="· 2020 — Sekarang">· 2020 — Present</span>
+        </div>
+        <p class="exp-summary" data-id="Mengelola tim multimedia dalam produksi konten media sosial, poster acara, sertifikat, hingga kebutuhan aset visual.">Led the multimedia team producing social media campaigns, event posters, certificates, and visual assets.</p>
       </div>
       <div class="exp-preview-item">
         <span class="role">Computer Lab &amp; Public Relations Assistant</span>
-        <span class="org">Al Irsyad Islamic Boarding School</span>
-        <span class="year">2021 — 2022</span>
+        <div class="exp-meta">
+          <span class="org">Al Irsyad Islamic Boarding School · Tengaran, Central Java</span>
+          <span class="year">· 2021 — 2022</span>
+        </div>
+        <p class="exp-summary" data-id="Membantu operasional lab komputer siswa sekaligus mengelola konten media sosial dan komunikasi dengan wali murid.">Managed student computer lab operations and handled social media content and parent inquiries.</p>
       </div>
     </div>
-    <a href="experience.html" class="btn btn-ghost">See full experience <span class="btn-arrow">→</span></a>
+    <a href="experience.html" class="btn btn-ghost" data-id="Lihat selengkapnya &lt;span class=&quot;btn-arrow&quot;&gt;→&lt;/span&gt;">See full experience <span class="btn-arrow">→</span></a>
   </div>
 </section>
 
-<!-- FEATURED PROJECT -->
+<!-- SELECTED PROJECTS -->
 <section id="project">
-  <div class="container project-feature">
-    <div class="carousel">
-      <div class="carousel-track">
-        <img src="images/roblox_mainmenu.png" alt="Roblox quartet card game - Main Menu">
-        <img src="images/roblox_main.png" alt="Roblox quartet card game">
-        <img src="images/roblox_score.png" alt="Roblox quartet card game - Score board">
-        <img src="images/roblox_mainmenu.png" alt="" aria-hidden="true">
-        <img src="images/roblox_main.png" alt="" aria-hidden="true">
-        <img src="images/roblox_score.png" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-kicker" data-id="Karya pilihan">Selected Work</span>
+      <h2 data-id="Proyek Pilihan">Selected Projects</h2>
+      <p data-id="Pilih kategori untuk melihat proyek System Analysis, UI/UX, maupun Manual Testing.">Filter by focus area across system analysis, UI/UX, and manual testing.</p>
+    </div>
+
+    <div class="role-filter" role="group" aria-label="Filter projects by focus area" data-role-filter data-filter-target="#home-projects">
+      <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button>
+      <button type="button" class="filter-pill" data-filter="analysis" aria-pressed="false" data-i18n="filter.analysis">System Analysis</button>
+      <button type="button" class="filter-pill" data-filter="uiux" aria-pressed="false" data-i18n="filter.uiux">UI/UX &amp; Web</button>
+      <button type="button" class="filter-pill" data-filter="qa" aria-pressed="false" data-i18n="filter.qa">Manual Testing</button>
+    </div>
+
+    <div id="home-projects">
+      <div class="projects-grid">
+        <article class="project-card" data-role="analysis qa">
+          <img src="images/annabae.png" alt="Annabae Business Management System dashboard showing monthly revenue, expenses, and sales breakdown">
+          <div class="project-card-body">
+            <span class="p-kicker" data-id="System Analysis &amp; Testing · Proyek Pribadi">System Analysis &amp; Testing · Personal Project</span>
+            <h3>Annabae Business Management System</h3>
+            <p data-id="Menyusun business rules dan workflow sistem operasional ecoprint, mengarahkan AI-assisted build, lalu menguji 42 test case secara manual.">Scoped business rules and workflows for an ecoprint system, directed an AI-assisted build, and tested 42 manual cases.</p>
+            <div class="tag-row">
+              <span class="tag">Requirements Analysis</span>
+              <span class="tag">AI-Assisted Build</span>
+              <span class="tag">Manual Testing</span>
+            </div>
+            <a href="annabae.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-role="qa">
+          <img src="images/zynergy.png" alt="ZYNERGY healthcare backoffice system testing overview">
+          <div class="project-card-body">
+            <span class="p-kicker" data-id="Manual &amp; API Testing · Proyek Akademik (Tim)">Manual &amp; API Testing · Academic Project (Team)</span>
+            <h3>ZYNERGY — Healthcare Backoffice System Testing</h3>
+            <p data-id="Menjalankan 44 test case manual dan API testing di Postman untuk 9 modul memakai teknik Black Box, ECP, BVA, dan Decision Table.">Executed 44 manual functional and Postman API test cases across 9 modules using Black Box, ECP, BVA, and Decision Table.</p>
+            <div class="tag-row">
+              <span class="tag">Manual Testing</span>
+              <span class="tag">API Testing</span>
+              <span class="tag">Postman</span>
+              <span class="tag">ECP &amp; BVA</span>
+            </div>
+            <a href="zynergy.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-role="uiux">
+          <img src="images/berdikari.png" alt="CV. Berdikari Silika Tuban company profile website UI design displayed on a laptop mockup">
+          <div class="project-card-body">
+            <span class="p-kicker" data-id="UI/UX Design · Proyek Magang (Tim)">UI/UX Design · Internship Project (Team)</span>
+            <h3>Company Profile Website UI — CV. Berdikari Silika</h3>
+            <p data-id="Mendesain UI/UX website profil perusahaan 4 halaman bersama tim (3 orang), dari sketsa wireframe hingga interactive prototype di Figma.">Designed a 4-page industrial company profile site in a 3-person team—from wireframe sketches to an interactive Figma prototype.</p>
+            <div class="tag-row">
+              <span class="tag">UI/UX Design</span>
+              <span class="tag">Wireframing</span>
+              <span class="tag">Figma Prototype</span>
+            </div>
+            <a href="berdikari.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
+          </div>
+        </article>
       </div>
     </div>
-    <div class="project-copy">
-      <span class="project-kicker">Featured Project</span>
-      <h2>Multiplayer Educational Quartet Card Game "Kartu Kuartet IPAS"</h2>
-      <p class="project-meta">Undergraduate Thesis · 2026</p>
-      <p>A multiplayer educational quartet card game for Grade 5 &amp; 6 students, built in Roblox Studio. It turns traditional quartet card gameplay into a 2–4 player interactive experience while integrating IPAS (science &amp; social studies) learning content.</p>
-      <div class="tag-row">
-        <span class="tag">Roblox Studio</span>
-        <span class="tag">Luau</span>
-        <span class="tag">ScreenGUI</span>
-        <span class="tag">Multiplayer Game Logic</span>
-      </div>
-      <a href="projects.html" class="btn btn-primary">More projects <span class="btn-arrow">→</span></a>
+
+    <div class="projects-more-wrap">
+      <a href="projects.html" class="btn btn-primary" data-id="Jelajahi proyek lainnya &lt;span class=&quot;btn-arrow&quot;&gt;→&lt;/span&gt;">Discover more projects <span class="btn-arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -179,9 +248,9 @@
 <section id="certificates" class="section-alt">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker">Recognition</span>
-      <h2>Certificates</h2>
-      <p>Courses and tests I've completed.</p>
+      <span class="section-kicker" data-id="Sertifikasi">Recognition</span>
+      <h2 data-id="Sertifikat">Certificates</h2>
+      <p data-id="Pelatihan dan ujian yang pernah saya selesaikan — klik sertifikat yang aktif untuk memperbesar.">Completed courses and tests — click the active certificate to zoom.</p>
     </div>
 
     <div class="cert-coverflow" data-cert-carousel>
@@ -190,11 +259,11 @@
         <figure class="cert-slide" data-title="RevoU Tech Academy — Data Analytics and Gen AI">
           <img src="images/sertifikat_revou.jpg" alt="RevoU Tech Academy — Data Analytics and Gen AI certificate">
         </figure>
-        <figure class="cert-slide" data-title="English Proficiency Test (EPT)">
+        <figure class="cert-slide" data-title="English Proficiency Test (EPT) — Score: 500">
           <img src="images/sertifikat_EPT.jpg" alt="English Proficiency Test certificate">
         </figure>
         <figure class="cert-slide" data-title="MySkill — Data Analyst Fundamentals">
-          <img src="images/sertif_datafundamental.jpg" alt="MySkill Data Analyst Fundamentals">
+          <img src="images/sertif_datafundamental.jpg" alt="MySkill Data Analyst Fundamentals certificate">
         </figure>
         <figure class="cert-slide" data-title="Junior Web Programming — Letter of Completion">
           <img src="images/Sertifikat_Kompetensi.jpg" alt="Junior Web Programming letter of completion">
@@ -211,25 +280,29 @@
 <section id="contact" class="contact">
   <div class="container">
     <div class="section-head">
-      <span class="section-kicker" style="color:var(--pink);">Let's connect</span>
-      <h2>Get in touch</h2>
-      <p>I'm open to opportunities where I can learn, contribute, and grow through real-world projects. Feel free to reach out! :)</p>
+      <span class="section-kicker" style="color:var(--pink);" data-id="Mari terhubung">Let's connect</span>
+      <h2 data-id="Hubungi saya">Get in touch</h2>
+      <p data-id="Saat ini terbuka untuk peluang kerja, magang, atau kolaborasi proyek di bidang Business/System Analysis, UI/UX, maupun Manual Testing.">Open to entry-level, internship, or project roles in Business/System Analysis, UI/UX, and Manual Testing.</p>
     </div>
     <div class="contact-grid">
       <a class="contact-item" href="https://wa.me/6281330098500" target="_blank" rel="noopener">
-        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.57L4 20l1.02-4.46A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 10.5c.3 2.4 2.6 4.7 5 5"/></svg></span>
-        <span><span class="label">Phone/WhatsApp</span><span class="value">+62 813 3009 8500</span></span>
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.36 7.57L4 20l1.02-4.46A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.5 10.5c.3 2.4 2.6 4.7 5 5"/></svg></span>
+        <span><span class="label">Phone / WhatsApp</span><span class="value">+62 813 3009 8500</span></span>
       </a>
       <a class="contact-item" href="mailto:rmadistyazzahra@gmail.com">
-        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg></span>
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg></span>
         <span><span class="label">Email</span><span class="value">rmadistyazzahra@gmail.com</span></span>
       </a>
       <a class="contact-item" href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">
-        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
         <span><span class="label">LinkedIn</span><span class="value">rahma-adisty-muffid-azzahra</span></span>
       </a>
+      <a class="contact-item" href="https://github.com/skyeesun" target="_blank" rel="noopener">
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></span>
+        <span><span class="label">GitHub</span><span class="value">github.com/skyeesun</span></span>
+      </a>
       <a class="contact-item" href="https://instagram.com/zethaer" target="_blank" rel="noopener">
-        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span>
+        <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span>
         <span><span class="label">Instagram</span><span class="value">@zethaer</span></span>
       </a>
     </div>
@@ -237,9 +310,17 @@
 </section>
 
 <footer class="site-footer">
-  © 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.
+  <div class="footer-inner">
+    <span data-i18n="footer.copy">© 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.</span>
+    <div class="footer-links">
+      <a href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=202609"></script>
 </body>
 </html>

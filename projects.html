@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=202609">
 </head>
 <body>
 
@@ -18,126 +18,166 @@
       <span class="brand-mark">RA</span>
       Rahma Adisty M. A.
     </a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
     <ul class="nav-links">
-      <li><a href="index.html#home">Home</a></li>
-      <li><a href="index.html#skills">Skills</a></li>
-      <li><a href="experience.html">Experience</a></li>
-      <li><a href="projects.html" class="active">Project</a></li>
-      <li><a href="index.html#certificates">Certificates</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+      <li><a href="experience.html" data-i18n="nav.experience">Experience</a></li>
+      <li><a href="projects.html" class="active" data-i18n="nav.projects">Projects</a></li>
+      <li><a href="index.html#certificates" data-i18n="nav.certificates">Certificates</a></li>
+      <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+      <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
 <section class="page-header">
   <div class="container">
-    <a href="index.html" class="breadcrumb">← Back to home</a>
-    <h1>Projects</h1>
-    <p>A selection of academic and team projects across web development and UI/UX design.</p>
+    <a href="index.html" class="breadcrumb" data-i18n="btn.backHome">← Back to home</a>
+    <h1 data-id="Proyek">Projects</h1>
+    <p data-id="Kumpulan proyek pribadi, magang, dan kuliah di bidang System Analysis, UI/UX Design, web, hingga Manual Testing.">Personal, internship, and academic projects across system analysis, UI/UX design, web, and manual testing.</p>
   </div>
 </section>
 
 <section>
   <div class="container">
-    <div class="projects-grid">
+    <div class="role-filter" role="group" aria-label="Filter projects by focus area" data-role-filter data-filter-target="#projects-list">
+      <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button>
+      <button type="button" class="filter-pill" data-filter="analysis" aria-pressed="false" data-i18n="filter.analysis">System Analysis</button>
+      <button type="button" class="filter-pill" data-filter="uiux" aria-pressed="false" data-i18n="filter.uiux">UI/UX &amp; Web</button>
+      <button type="button" class="filter-pill" data-filter="qa" aria-pressed="false" data-i18n="filter.qa">Manual Testing</button>
+      <button type="button" class="filter-pill" data-filter="others" aria-pressed="false" data-i18n="filter.others">Others</button>
+    </div>
 
-      <div class="project-card">
-        <img src="images/kuartet.png" alt="Quartet card game screenshot">
+    <div class="projects-grid" id="projects-list">
+
+      <div class="project-card" data-role="analysis uiux">
+        <img src="images/tinksy-01.jpg" alt="Tinksy creative-learning workspace in Cloud Dawn theme">
         <div class="project-card-body">
-          <span class="p-kicker">Multiplayer Game Development · Undergraduate Thesis 2026</span>
+          <span class="p-kicker" data-id="Product Concept &amp; UX Direction (AI-Assisted) · Proyek Pribadi">Product Concept &amp; UX Direction (AI-Assisted) · Personal Project</span>
+          <h3>Tinksy — Personal Creative-Learning Workspace</h3>
+          <p data-id="Tempat menyimpan link tutorial, memantau progres latihan, dan memajang karya hasilnya—dirancang lewat 5 iterasi desain sampai jadi Mirror Lotus Pond.">Turns saved tutorials into tracked practice and a connected artwork gallery, shaped through 5 UX iterations.</p>
+          <div class="tag-row">
+            <span class="tag">Product Concept</span>
+            <span class="tag">UX Direction</span>
+            <span class="tag">AI-Assisted Build</span>
+          </div>
+          <a href="tinksy.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-role="analysis uiux">
+        <img src="images/wonderloom-01.jpg" alt="Wonderloom personal knowledge exploration app showing connected planets in Deep Cosmos theme">
+        <div class="project-card-body">
+          <span class="p-kicker" data-id="Product Concept &amp; UX Direction (AI-Assisted) · Proyek Pribadi">Product Concept &amp; UX Direction (AI-Assisted) · Personal Project</span>
+          <h3>Wonderloom — Personal Knowledge Exploration App</h3>
+          <p data-id="Aplikasi web lokal untuk mencatat pertanyaan, mengembangkan cabang eksplorasi, menyimpan insight, dan menghubungkan ide lewat dua pilihan tema.">Local-first web app for branching questions, logging insights, and linking ideas across a dual-theme cosmos.</p>
+          <div class="tag-row">
+            <span class="tag">Product Specs</span>
+            <span class="tag">Information Architecture</span>
+            <span class="tag">AI-Assisted Build</span>
+          </div>
+          <a href="wonderloom.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-role="others">
+        <img src="images/kuartet.png" alt="Kartu Kuartet IPAS multiplayer educational card game screenshot">
+        <div class="project-card-body">
+          <span class="p-kicker" data-id="Game Edukasi Multiplayer · Proyek Skripsi 2026">Multiplayer Game Development · Undergraduate Thesis 2026</span>
           <h3>Kartu Kuartet IPAS — Multiplayer Educational Quartet Card Game</h3>
-          <p>A multiplayer educational quartet card game for Phase C (Grade 5 &amp; 6 students), built in Roblox Studio, integrating IPAS learning content into the gameplay.</p>
+          <p data-id="Game kartu kuartet edukasi multiplayer di Roblox Studio untuk siswa SD kelas 5–6 yang memadukan materi IPAS ke dalam permainan.">2–4 player educational quartet card game for Grade 5–6 students in Roblox Studio, integrating IPAS learning.</p>
           <div class="tag-row">
             <span class="tag">Roblox Studio</span>
             <span class="tag">Luau</span>
             <span class="tag">ScreenGUI</span>
           </div>
-          <a href="quartet-game.html" class="project-link">View Case Study →</a>
+          <a href="quartet-game.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
         </div>
       </div>
 
-      <div class="project-card">
-        <img src="images/annabae.png">
+      <div class="project-card" data-role="analysis qa">
+        <img src="images/annabae.png" alt="Annabae Business Management System dashboard showing monthly revenue, expenses, and sales breakdown">
         <div class="project-card-body">
-          <span class="p-kicker">Personal Project · In Progress</span>
+          <span class="p-kicker" data-id="System Analysis &amp; Testing · Proyek Pribadi">System Analysis &amp; Testing · Personal Project</span>
           <h3>Annabae Business Management System</h3>
-          <p>A web-based system for an ecoprint business, covering inventory, sales, consignment, and expenses. Built through AI-assisted development.</p>
+          <p data-id="Menyusun business rules dan workflow sistem operasional ecoprint, mengarahkan AI-assisted build, lalu menguji fiturnya lewat manual testing.">Scoped business rules and workflows for an ecoprint operations system, directed an AI-assisted build, and tested manually.</p>
           <div class="tag-row">
             <span class="tag">Requirements Analysis</span>
-            <span class="tag">AI-Assisted Development</span>
+            <span class="tag">AI-Assisted Build</span>
             <span class="tag">Manual Testing</span>
           </div>
-          <a href="annabae.html" class="project-link">View Case Study →</a>
+          <a href="annabae.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
         </div>
       </div>
 
-      <div class="project-card">
-        <img src="images/zynergy.png" alt="ZYNERGY healthcare backoffice system">
+      <div class="project-card" data-role="qa">
+        <img src="images/zynergy.png" alt="ZYNERGY healthcare backoffice system testing overview">
         <div class="project-card-body">
-          <span class="p-kicker">Software Testing · Academic Project (Team)</span>
+          <span class="p-kicker" data-id="Manual &amp; API Testing · Proyek Kuliah (Tim)">Manual &amp; API Testing · Academic Project (Team)</span>
           <h3>ZYNERGY — Healthcare Backoffice System Testing</h3>
-          <p>Tested a healthcare backoffice system through manual functional and API testing using Postman. Developed and executed test cases using ECP, BVA, and Decision Table techniques.</p>
-          <p>Note: ZYNERGY is a backoffice system with restricted access.</p>
+          <p data-id="Menguji sistem backoffice kesehatan lewat 44 test case manual dan API testing di Postman memakai teknik ECP, BVA, dan Decision Table.">Tested a healthcare backoffice system via 44 manual and Postman API test cases using ECP, BVA, and Decision Table.</p>
           <div class="tag-row">
             <span class="tag">Manual Testing</span>
             <span class="tag">API Testing</span>
             <span class="tag">Postman</span>
-            <span class="tag">Black Box Testing</span>
-            <span class="tag">Test Case</span>
-            <span class="tag">ECP</span>
-            <span class="tag">BVA</span>
+            <span class="tag">ECP &amp; BVA</span>
           </div>
-          <a href="zynergy.html" class="project-link">View Case Study →</a>
+          <a href="zynergy.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
         </div>
       </div>
 
-      <div class="project-card">
-        <img src="images/berdikari.png" alt="Company profile website UI design">
+      <div class="project-card" data-role="uiux">
+        <img src="images/berdikari.png" alt="CV. Berdikari Silika Tuban company profile website UI design mockup">
         <div class="project-card-body">
-          <span class="p-kicker">CV. Berdikari Silika · PKL Project (Team)</span>
-          <h3>Company Profile Website UI Design</h3>
-          <p>Collaborated with two team members to design the UI/UX of a company profile website, from wireframes to interactive prototypes with animations.</p>
+          <span class="p-kicker" data-id="UI/UX Design · Proyek Magang (Tim)">UI/UX Design · Internship Project (Team)</span>
+          <h3>Company Profile Website UI — CV. Berdikari Silika</h3>
+          <p data-id="Mendesain UI/UX website profil perusahaan bersama tim (3 orang), mulai dari sketsa wireframe hingga interactive prototype di Figma.">Designed a company profile website UI/UX in a 3-person team, from wireframe sketches to an interactive Figma prototype.</p>
           <div class="tag-row">
             <span class="tag">UI/UX Design</span>
             <span class="tag">Wireframing</span>
             <span class="tag">Prototyping</span>
           </div>
-          <a href="https://www.figma.com/proto/gPInNkleb2ygpLtmS6mmF1/Company-Profile_CV-BERIDKARI-SILIKA-TUBAN?node-id=28-33&p=f&viewport=-3552%2C1135%2C0.67&t=YFwK6utgwodE1Gb5-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=28%3A33&page-id=0%3A1" class="project-link">Take a look (Figma required) →</a>
+          <a href="berdikari.html" class="project-link" data-i18n="btn.caseStudy">View Case Study →</a>
         </div>
       </div>
 
-      <div class="project-card">
-        <img src="images/money_mastery.png">
+      <div class="project-card" data-role="uiux">
+        <img src="images/money_mastery.png" alt="Money Mastery personal finance management web application login interface">
         <div class="project-card-body">
-          <span class="p-kicker">Web Development · Academic Project (Team)</span>
+          <span class="p-kicker" data-id="Web Development · Proyek Kuliah (Tim)">Web Development · Academic Project (Team)</span>
           <h3>Money Mastery — Personal Finance Management Website</h3>
-          <p>A web-based personal finance app to record income and expenses, track transactions, and view spending patterns. Also published as an academic article.</p>
+          <p data-id="Aplikasi web untuk mencatat pemasukan, pengeluaran, dan pola transaksi harian—sekaligus dipublikasikan sebagai artikel ilmiah.">Web app to track personal income, expenses, and spending patterns—also published as an academic paper.</p>
           <div class="tag-row">
             <span class="tag">HTML</span>
             <span class="tag">CSS</span>
             <span class="tag">JavaScript</span>
             <span class="tag">MySQL</span>
           </div>
-          <a href="https://santika.upnjatim.ac.id/submissions/index.php/santika/article/view/445" target="_blank" rel="noopener" class="project-link">Read the published paper →</a>
+          <a href="https://santika.upnjatim.ac.id/submissions/index.php/santika/article/view/445" target="_blank" rel="noopener" class="project-link" data-id="Baca artikel ilmiah →">Read the published paper →</a>
         </div>
       </div>
 
-      <div class="project-card">
-        <img src="images/cinera.png" alt="CINERA cinema ticketing app UI">
+      <div class="project-card" data-role="uiux">
+        <img src="images/cinera.png" alt="CINERA cinema ticketing application mobile UI design screens">
         <div class="project-card-body">
-          <span class="p-kicker">UI/UX Design · Academic Project (Team)</span>
+          <span class="p-kicker" data-id="UI/UX Design · Proyek Kuliah (Tim)">UI/UX Design · Academic Project (Team)</span>
           <h3>CINERA — Cinema Ticketing Application</h3>
-          <p>Designed the UI/UX for a cinema ticketing app — browsing movies, choosing showtimes and seats, and completing ticket purchases.</p>
+          <p data-id="Mendesain tampilan aplikasi tiket bioskop: mulai dari eksplorasi film, pemilihan jadwal &amp; kursi, hingga proses checkout tiket.">Designed the mobile UI/UX for a cinema ticketing app: browsing films, picking showtimes and seats, and checkout.</p>
           <div class="tag-row">
             <span class="tag">Figma</span>
             <span class="tag">User Flows</span>
             <span class="tag">Prototyping</span>
           </div>
-          <a href="https://www.figma.com/proto/JhjkZyWb90vOMyAO9UTrMS/PROJECT-CINERA-APP?node-id=6-5&viewport=292%2C-378%2C0.6&t=KEBdp1iNEZacBLnD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=6%3A5&page-id=0%3A1" class="project-link">Take a look (Figma required) →</a>
+          <a href="https://www.figma.com/proto/JhjkZyWb90vOMyAO9UTrMS/PROJECT-CINERA-APP?node-id=6-5&viewport=292%2C-378%2C0.6&t=KEBdp1iNEZacBLnD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=6%3A5&page-id=0%3A1" target="_blank" rel="noopener" class="project-link" data-id="Lihat prototipe (butuh Figma) →">Take a look (Figma required) →</a>
         </div>
       </div>
 
@@ -145,10 +185,33 @@
   </div>
 </section>
 
+<section class="subpage-cta">
+  <div class="container subpage-cta-inner">
+    <div>
+      <h2 data-i18n="cta.title">Interested in working together?</h2>
+      <p data-i18n="cta.desc">Open to entry-level, internship, or project roles in Business/System Analysis, UI/UX, and Manual Testing.</p>
+    </div>
+    <div class="subpage-cta-links">
+      <a class="subpage-cta-pill" href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a class="subpage-cta-pill" href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="subpage-cta-pill" href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a class="subpage-cta-pill" href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
 <footer class="site-footer">
-  © 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.
+  <div class="footer-inner">
+    <span data-i18n="footer.copy">© 2026 Rahma Adisty Muffid Azzahra. Built with HTML &amp; CSS.</span>
+    <div class="footer-links">
+      <a href="mailto:rmadistyazzahra@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/rahma-adisty-muffid-azzahra" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/skyeesun" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://wa.me/6281330098500" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/script.js?v=202609"></script>
 </body>
 </html>
